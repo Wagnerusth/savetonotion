@@ -1,0 +1,14 @@
+{
+    "extensionName": {
+        "message": "حفظ ChatGPT في Notion",
+        "description": "حفظ ChatGPT في Notion"
+    },
+    "extensionDescription": {
+        "message": "احفظ محادثات ChatGPT في Notion بنقرة واحدة. تصدير محادثات ChatGPT بشكل جماعي",
+        "description": "احفظ محادثات ChatGPT في Notion بنقرة واحدة. تصدير محادثات ChatGPT بشكل جماعي"
+    },
+    "popup": {
+        "message": "حفظ ChatGPT في Notion",
+        "description": "حفظ ChatGPT في Notion"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "extensionName": {
+        "message": "บันทึก ChatGPT ไปยัง Notion",
+        "description": "บันทึก ChatGPT ไปยัง Notion"
+    },
+    "extensionDescription": {
+        "message": "บันทึกการสนทนา ChatGPT ไปยัง Notion ด้วยคลิกเดียว ส่งออกการสนทนา ChatGPT เป็นกลุ่ม",
+        "description": "บันทึกการสนทนา ChatGPT ไปยัง Notion ด้วยคลิกเดียว ส่งออกการสนทนา ChatGPT เป็นกลุ่ม"
+    },
+    "popup": {
+        "message": "บันทึก ChatGPT ไปยัง Notion",
+        "description": "บันทึก ChatGPT ไปยัง Notion"
+    }
+}

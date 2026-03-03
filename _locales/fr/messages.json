@@ -1,0 +1,14 @@
+{
+    "extensionName": {
+        "message": "Enregistrer ChatGPT dans Notion",
+        "description": "Enregistrer ChatGPT dans Notion"
+    },
+    "extensionDescription": {
+        "message": "Enregistrez les conversations ChatGPT dans Notion en un clic. Exportez les conversations ChatGPT en masse",
+        "description": "Enregistrez les conversations ChatGPT dans Notion en un clic. Exportez les conversations ChatGPT en masse"
+    },
+    "popup": {
+        "message": "Enregistrer ChatGPT dans Notion",
+        "description": "Enregistrer ChatGPT dans Notion"
+    }
+}

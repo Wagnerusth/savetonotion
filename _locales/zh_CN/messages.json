@@ -1,0 +1,14 @@
+{
+    "extensionName": {
+        "message": "保存 ChatGPT 到 Notion",
+        "description": "保存 ChatGPT 到 Notion"
+    },
+    "extensionDescription": {
+        "message": "一键将 ChatGPT 对话保存到 Notion。批量导出 ChatGPT 对话",
+        "description": "一键将 ChatGPT 对话保存到 Notion。批量导出 ChatGPT 对话"
+    },
+    "popup": {
+        "message": "保存 ChatGPT 到 Notion",
+        "description": "保存 ChatGPT 到 Notion"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "extensionName": {
+        "message": "ChatGPT को Notion में सहेजें",
+        "description": "ChatGPT को Notion में सहेजें"
+    },
+    "extensionDescription": {
+        "message": "एक क्लिक में ChatGPT वार्तालापों को Notion में सहेजें। ChatGPT वार्तालापों को थोक में निर्यात करें",
+        "description": "एक क्लिक में ChatGPT वार्तालापों को Notion में सहेजें। ChatGPT वार्तालापों को थोक में निर्यात करें"
+    },
+    "popup": {
+        "message": "ChatGPT को Notion में सहेजें",
+        "description": "ChatGPT को Notion में सहेजें"
+    }
+}

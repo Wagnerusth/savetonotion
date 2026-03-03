@@ -1,0 +1,14 @@
+{
+    "extensionName": {
+        "message": "Lưu ChatGPT vào Notion",
+        "description": "Lưu ChatGPT vào Notion"
+    },
+    "extensionDescription": {
+        "message": "Lưu các cuộc trò chuyện ChatGPT vào Notion chỉ bằng một cú nhấp chuột. Xuất hàng loạt các cuộc trò chuyện ChatGPT",
+        "description": "Lưu các cuộc trò chuyện ChatGPT vào Notion chỉ bằng một cú nhấp chuột. Xuất hàng loạt các cuộc trò chuyện ChatGPT"
+    },
+    "popup": {
+        "message": "Lưu ChatGPT vào Notion",
+        "description": "Lưu ChatGPT vào Notion"
+    }
+}

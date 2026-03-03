@@ -1,0 +1,14 @@
+{
+    "extensionName": {
+        "message": "ChatGPTをNotionに保存",
+        "description": "ChatGPTをNotionに保存"
+    },
+    "extensionDescription": {
+        "message": "ワンクリックでChatGPTの会話をNotionに保存。ChatGPTの会話を一括エクスポート",
+        "description": "ワンクリックでChatGPTの会話をNotionに保存。ChatGPTの会話を一括エクスポート"
+    },
+    "popup": {
+        "message": "ChatGPTをNotionに保存",
+        "description": "ChatGPTをNotionに保存"
+    }
+}

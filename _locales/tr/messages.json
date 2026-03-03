@@ -1,0 +1,14 @@
+{
+    "extensionName": {
+        "message": "ChatGPT'yi Notion'a Kaydet",
+        "description": "ChatGPT'yi Notion'a Kaydet"
+    },
+    "extensionDescription": {
+        "message": "ChatGPT konuşmalarını tek tıkla Notion'a kaydedin. ChatGPT konuşmalarını toplu olarak dışa aktarın",
+        "description": "ChatGPT konuşmalarını tek tıkla Notion'a kaydedin. ChatGPT konuşmalarını toplu olarak dışa aktarın"
+    },
+    "popup": {
+        "message": "ChatGPT'yi Notion'a Kaydet",
+        "description": "ChatGPT'yi Notion'a Kaydet"
+    }
+}

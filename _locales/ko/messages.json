@@ -1,0 +1,14 @@
+{
+    "extensionName": {
+        "message": "ChatGPT를 Notion에 저장",
+        "description": "ChatGPT를 Notion에 저장"
+    },
+    "extensionDescription": {
+        "message": "원클릭으로 ChatGPT 대화를 Notion에 저장. ChatGPT 대화 일괄 내보내기",
+        "description": "원클릭으로 ChatGPT 대화를 Notion에 저장. ChatGPT 대화 일괄 내보내기"
+    },
+    "popup": {
+        "message": "ChatGPT를 Notion에 저장",
+        "description": "ChatGPT를 Notion에 저장"
+    }
+}

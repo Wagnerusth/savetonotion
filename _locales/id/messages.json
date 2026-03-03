@@ -1,0 +1,14 @@
+{
+    "extensionName": {
+        "message": "Simpan ChatGPT ke Notion",
+        "description": "Simpan ChatGPT ke Notion"
+    },
+    "extensionDescription": {
+        "message": "Simpan percakapan ChatGPT ke Notion dengan satu klik. Ekspor percakapan ChatGPT secara massal",
+        "description": "Simpan percakapan ChatGPT ke Notion dengan satu klik. Ekspor percakapan ChatGPT secara massal"
+    },
+    "popup": {
+        "message": "Simpan ChatGPT ke Notion",
+        "description": "Simpan ChatGPT ke Notion"
+    }
+}
